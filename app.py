@@ -62,7 +62,7 @@ if st.button("Получить прогноз"):
         "Longitude": Longitude
     }
     # Определяем URL-адрес API для получения прогноза
-    url = 'http://127.0.0.1:8000/predict'
+    url = 'https://dpo-regression.onrender.com/predict'
     # Отправляем POST-запрос к API с данными в формате JSON
     response = requests.post(url, json=data)
 

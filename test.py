@@ -1,7 +1,7 @@
 import requests
 
 # URL API
-url = 'http://127.0.0.1:8000/predict'
+url = 'https://dpo-regression.onrender.com/predict'
 
 # Сбор данных от пользователя
 print("Введите параметры для прогноза цены на жильё.")
